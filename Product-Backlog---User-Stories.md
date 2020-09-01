@@ -1,7 +1,5 @@
-Patients
-* As a patient, I want to be able to make an appointment with a doctor, so I can receive medical services.
-
 Nurses
+* As a nurse, I want to help Patients make an appointment with a doctor at a specific date and time, so they can receive medical services.
 * As a nurse, I want to be able to create a patient record, so the patient’s info is persisted.
 * As a nurse, I want to be able to edit a patient record, so I can make changes to patient info as necessary.
 * As a nurse, I want to be able to delete a patient record, so information of former patients will not clutter 
