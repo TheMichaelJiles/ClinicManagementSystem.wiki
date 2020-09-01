@@ -18,4 +18,5 @@ Doctors
 9.  As a doctor, I want to able to add/remove a select amount of tests, so that I can order all that is needed.
 
 Admins
+
 10) As an admin, I want to be able to query the DB and view the results in tabular format.
