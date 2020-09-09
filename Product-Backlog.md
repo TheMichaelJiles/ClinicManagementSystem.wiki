@@ -6,3 +6,5 @@
 5. Add functionality to track information during an appointment. Diagnosis & tests.
 6. Add functionality to edit & tracks orders including tests. (covers stories 8, 9)
 7. Add admin functionality to view DB info in tabular manner. (cover stories 10)
+
+User Stories found here: https://github.com/TheMichaelJiles/ClinicManagementSystem/wiki/User-Stories
