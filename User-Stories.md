@@ -19,4 +19,4 @@ Doctors
 
 Admins
 
-10) As an admin, I want to be able to query the DB and view the results in tabular format.
+10) As an admin, I want to be able to query the DB and view the results in tabular format, so that I may view stored data on demand.
