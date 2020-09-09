@@ -7,7 +7,7 @@ Nurses
     up the search results.
 5.  As a nurse, I want to be able to search for a patient’s personal information, so I can filter my search for a 
     particular patient.
-6.  As a nurse, I want to be able to log in to my own account, so that I can perform my duties within the system.
+6.  As a nurse, I want to be able to log in as a user, so that I can perform my duties within the system.
 
 Doctors
 
