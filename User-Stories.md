@@ -17,5 +17,5 @@ Nurses
 11. As a nurse, I want to be able to enter initial and final diagnosis for a patient, so that the patients diagnosis can be fully completed.
 
 Admins
-11. As an admin, I would like to be able to login separately from other users of the system, so that my tasks are separate.
-12. As an admin, I want to be able to query the DB and view the results in tabular format, so that I may view stored data on demand.
+12. As an admin, I would like to be able to login separately from other users of the system, so that my tasks are separate.
+13. As an admin, I want to be able to query the DB and view the results in tabular format, so that I may view stored data on demand.
