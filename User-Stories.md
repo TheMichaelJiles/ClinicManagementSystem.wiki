@@ -8,15 +8,14 @@ Nurses
 5.  As a nurse, I want to be able to search for a patient’s personal information, so I can filter my search for a 
     particular patient.
 6.  As a nurse, I want to be able to log in as a user, so that I can perform my duties within the system.
-
-Doctors
-
-7.  As a doctor, I want to be able to view upcoming scheduled patient appointments requiring diagnoses, so I know 
+7.  As a nurse, I want to be able to view upcoming scheduled patient appointments requiring diagnoses, so I know 
     what visits I have coming up.
-8.  As a doctor, I want to be able to view all tests that are ordered for the visit in an intuitive manner, so 
+8.  As a nurse, I want to be able to view all tests that are ordered for the visit in an intuitive manner, so 
     that it's clear to the user.
-9.  As a doctor, I want to able to add/remove a select amount of tests, so that I can order all that is needed.
+9.  As a nurse, I want to able to add/remove a select amount of tests, so that I can order all that is needed.
+10. As a nurse, I want to be able to enter routine checkups for patients, so that there checkups are recorded.
+11. As a nurse, I want to be able to enter initial and final diagnosis for a patient, so that the patients diagnosis can be fully completed.
 
 Admins
-
-10) As an admin, I want to be able to query the DB and view the results in tabular format, so that I may view stored data on demand.
+11. As an admin, I would like to be able to login separately from other users of the system, so that my tasks are separate.
+12. As an admin, I want to be able to query the DB and view the results in tabular format, so that I may view stored data on demand.
