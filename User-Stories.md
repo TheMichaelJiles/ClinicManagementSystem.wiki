@@ -15,7 +15,5 @@ Nurses
 9.  As a nurse, I want to able to add/remove a select amount of tests, so that I can order all that is needed.
 10. As a nurse, I want to be able to enter routine checkups for patients, so that there checkups are recorded.
 11. As a nurse, I want to be able to enter initial and final diagnosis for a patient, so that the patients diagnosis can be fully completed.
-
-Admins
 12. As an admin, I would like to be able to login separately from other users of the system, so that my tasks are separate.
 13. As an admin, I want to be able to query the DB and view the results in tabular format, so that I may view stored data on demand.
