@@ -1,4 +1,3 @@
-Nurses
 1.  As a nurse, I want to help Patients make an appointment with a doctor at a specific date and time, so they can 
     receive medical services.
 2.  As a nurse, I want to be able to create a patient record, so the patient’s info is persisted.
