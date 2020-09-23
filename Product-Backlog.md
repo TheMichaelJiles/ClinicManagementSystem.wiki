@@ -5,7 +5,8 @@
 4. View upcoming appointments based on Patient info (covers stories 5, 6, 7)
 5. Add functionality to track information during an appointment. Diagnosis & tests. (covers stories 10, 11)
 6. Add functionality to edit & tracks orders including tests. (covers stories 8, 9)
-7. Add admin login. (covers stories 12)
-8. Add admin functionality to view DB info in tabular manner. (cover stories 13)
+7. Add admin login. (covers story 12)
+8. Add admin functionality to view DB info in tabular manner. (covers story 13)
+9. Add additional feature for querying a report breakdown between 2 dates. (covers story 14)
 
 User Stories found here: https://github.com/TheMichaelJiles/ClinicManagementSystem/wiki/User-Stories
